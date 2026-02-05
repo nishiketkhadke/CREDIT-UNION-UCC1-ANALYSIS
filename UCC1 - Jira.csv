@@ -1,0 +1,154 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Custom field (Development),Custom field (Issue color),Custom field (Rank),Sprint,Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Custom field (Vulnerability),Parent,Parent key,Parent summary,Status Category,Status Category Changed
+803 Production go-live readiness,UCC1-33,10244,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 1:08 PM,10/Dec/25 1:59 PM,16/Dec/25 11:13 AM,,,0,golive,,"As a *Project Manager*, I want a go-live checklist that ensures all modules, logs, alerts, and dashboards are fully operational.
+*Acceptance Criteria:*
+
+* *Given* go-live date
+* *When* all checks pass
+* *Then* system can be moved to production",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000fj:,"Sprint 4 (Hardening, Security)",,3.0,,,10195,UCC1-8,"Deployment, UAT & Go-Live",To Do,10/Dec/25 1:08 PM
+802 Deploy solution in staging environment,UCC1-32,10242,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 1:07 PM,10/Dec/25 1:58 PM,10/Dec/25 1:58 PM,,,0,deployment,,"As a *DevOps Engineer*, I want the automation to be deployed to staging for performance validation.
+*Acceptance Criteria:*
+
+* *Given* staging environment exists
+* *When* deployment runs
+* *Then* system must process at least 1,000 UCC-1 filings end-to-end",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000fb:,"Sprint 4 (Hardening, Security)",,3.0,,,10195,UCC1-8,"Deployment, UAT & Go-Live",To Do,10/Dec/25 1:07 PM
+801 Conduct UAT with business users,UCC1-31,10240,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 1:07 PM,10/Dec/25 1:58 PM,10/Dec/25 1:58 PM,,,0,deployment,,"As a *BA*, I want to organize UAT sessions so business users validate system functionality.
+*Acceptance Criteria:*
+
+* *Given* all development is complete
+* *When* UAT begins
+* *Then* 100% test scenarios must be executed",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000f3:,"Sprint 4 (Hardening, Security)",,5.0,,,10195,UCC1-8,"Deployment, UAT & Go-Live",To Do,10/Dec/25 1:07 PM
+703 Enforce document access control,UCC1-30,10238,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 1:06 PM,10/Dec/25 1:58 PM,10/Dec/25 1:58 PM,,,0,document-security,,"As a *Compliance Officer*, I want sensitive UCC-1 documents to be accessible only to authorized roles.
+*Acceptance Criteria:*
+
+* *Given* user role is unauthorized
+* *When* trying to open UCC-1 file
+* *Then* system must deny access",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000ev:,Sprint 3 (UI + Dashboard),,8.0,,,10194,UCC1-7,"Security, Roles & Compliance",To Do,10/Dec/25 1:06 PM
+702 Enable audit trail for all user actions,UCC1-29,10236,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 1:05 PM,10/Dec/25 1:58 PM,10/Dec/25 1:57 PM,,,0,audit,security,"As an *Auditor*, I need a log of every user action for compliance review.
+*Acceptance Criteria:*
+
+* *When* user updates a field
+* *Then* log must capture user, time, old value, new value",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000en:,Sprint 3 (UI + Dashboard),,5.0,,,10194,UCC1-7,"Security, Roles & Compliance",To Do,10/Dec/25 1:05 PM
+701 Implement role-based access,UCC1-28,10234,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 1:04 PM,10/Dec/25 1:57 PM,10/Dec/25 1:57 PM,,,0,security,,"As a *Security Admin*, I want users to access only those modules they are authorized for.
+*Acceptance Criteria:*
+
+* *Given* user role = Compliance
+* *Then* access = full exceptions + dashboard",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000ef:,Sprint 3 (UI + Dashboard),,5.0,,,10194,UCC1-7,"Security, Roles & Compliance",To Do,10/Dec/25 1:04 PM
+603 Apply advanced filters,UCC1-27,10232,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 1:00 PM,10/Dec/25 1:57 PM,10/Dec/25 1:57 PM,,,0,filters,,"As a *User*, I want to filter filings by date, loan number, debtor name, status, and exceptions.
+*Acceptance Criteria:*
+
+* *When* user selects any filter
+* *Then* grid should display filtered results instantly",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000e7:,Sprint 3 (UI + Dashboard),,8.0,,,10193,UCC1-6,Dashboard & Reporting,To Do,10/Dec/25 1:00 PM
+602 Export reports to Excel/PDF,UCC1-26,10230,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:56 PM,10/Dec/25 1:57 PM,10/Dec/25 1:57 PM,,,0,reporting,,"As a *Manager*, I want to export filing data for monthly audits.
+*Acceptance Criteria:*
+
+* *Given* user clicks “Export”
+* *When* exporting
+* *Then* system generates Excel/PDF",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000dz:,Sprint 3 (UI + Dashboard),,5.0,,,10193,UCC1-6,Dashboard & Reporting,To Do,10/Dec/25 12:56 PM
+601 Create real-time dashboard,UCC1-25,10228,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:54 PM,10/Dec/25 1:57 PM,10/Dec/25 1:57 PM,,,0,dashboard,,"As a *Compliance Officer*, I want a real-time dashboard showing filing statuses so I can monitor processing load.
+*Acceptance Criteria:*
+
+* *Given* dashboard loads
+* *When* new filings are processed
+* *Then* counts must update automatically",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000dr:,Sprint 3 (UI + Dashboard),,13.0,,,10193,UCC1-6,Dashboard & Reporting,To Do,10/Dec/25 12:54 PM
+503 Add comments & attach supporting documents,UCC1-24,10226,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:52 PM,10/Dec/25 1:57 PM,10/Dec/25 1:57 PM,,,0,attachments,,"As a *Legal Assistant*, I want to upload supporting documents or comments when resolving an exception.
+*Acceptance Criteria:*
+
+* *Given* exception detail screen
+* *When* user uploads a document
+* *Then* it is stored and linked to exception record",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000dj:,Sprint 2 (Verification),,5.0,,,10192,UCC1-5,Exception Management Workflow,To Do,10/Dec/25 12:52 PM
+502 Allow users to assign exception to team members,UCC1-23,10224,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:41 PM,10/Dec/25 1:57 PM,10/Dec/25 1:57 PM,,,0,assignment,,"As an *Operations Manager*, I want to assign exception cases to individuals so accountability is maintained.
+*Acceptance Criteria:*
+
+* *Given* an exception item
+* *When* user selects “Assign To”
+* *Then* the case must be linked to the selected user",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000db:,Sprint 2 (Verification),,3.0,,,10192,UCC1-5,Exception Management Workflow,To Do,10/Dec/25 12:41 PM
+501 Display exceptions in user dashboard,UCC1-22,10222,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:40 PM,10/Dec/25 1:56 PM,10/Dec/25 1:56 PM,,,0,exception,UI,"As a *Compliance Officer*, I want to see all exception filings in one dashboard so I can review and correct them efficiently.
+*Acceptance Criteria:*
+
+* *Given* exceptions exist
+* *When* user opens dashboard
+* *Then* exception list must load with filters",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000d3:,Sprint 2 (Verification),,8.0,,,10192,UCC1-5,Exception Management Workflow,To Do,10/Dec/25 12:40 PM
+401 Auto-verify extracted data with LOS,UCC1-21,10220,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:39 PM,10/Dec/25 1:56 PM,10/Dec/25 1:56 PM,,,0,,,"As a *Compliance Officer*, I want extracted debtor and loan information to be automatically compared with LOS data so manual checking is minimized.
+*Acceptance Criteria:*
+
+* *Given* LOS API is available
+* *When* verification runs
+* *Then* debtor names must match with ≥ 90% fuzzy accuracy
+* *And* loan numbers must match exactly",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000cb:,Sprint 2 (Verification),,13.0,,,10191,UCC1-4,LOS Verification Engine,To Do,10/Dec/25 12:39 PM
+403 Log LOS response for reference,UCC1-20,10218,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:38 PM,10/Dec/25 1:56 PM,10/Dec/25 1:56 PM,,,0,API,LOS,"As a *Compliance Officer*, I want LOS API responses saved for future audits.
+*Acceptance Criteria:*
+
+* *Given* LOS reply is received
+* *Then* system must store complete payload in SQL",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000cn:,Sprint 2 (Verification),,3.0,,,10191,UCC1-4,LOS Verification Engine,To Do,10/Dec/25 12:38 PM
+402 Flag mismatches based on verification rules,UCC1-19,10216,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:37 PM,10/Dec/25 1:56 PM,10/Dec/25 1:56 PM,,,0,exception-detection,,"As a *Legal Assistant*, I want the system to mark discrepancies when collateral or debtor information differs from LOS.
+*Acceptance Criteria:*
+
+* *Given* mismatches occur
+* *When* verification completes
+* *Then* mark filing as “Exception”",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000cf:,Sprint 2 (Verification),,5.0,,,10191,UCC1-4,LOS Verification Engine,To Do,10/Dec/25 12:37 PM
+303 Log processing history for audits,UCC1-18,10214,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:20 PM,10/Dec/25 1:56 PM,10/Dec/25 1:56 PM,,,0,audit-log,,"As an *Auditor*, I want a history trail for each filing so audit reviews can validate system actions.
+*Acceptance Criteria:*
+
+* *Given* any processing step occurs
+* *When* data is updated
+* *Then* system must log timestamp, action, and user/system ID",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000c7:,Sprint 1 (Email + Extract,,5.0,,,10190,UCC1-3,Data Normalization & Storage,To Do,10/Dec/25 12:20 PM
+302 Implement duplicate filing detection,UCC1-17,10212,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:18 PM,10/Dec/25 1:56 PM,10/Dec/25 1:56 PM,,,0,deduplication,,"As a *Compliance Officer*, I want the system to detect duplicate filings based on debtor name + loan number + date so redundant entries are flagged.
+*Acceptance Criteria:*
+
+* *Given* an incoming filing
+* *When* a matching record exists
+* *Then* system must mark it as potential duplicate",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000bz:,Sprint 1 (Email + Extract,,5.0,,,10190,UCC1-3,Data Normalization & Storage,To Do,10/Dec/25 12:18 PM
+301 Store extracted UCC-1 fields in SQL,UCC1-16,10210,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Highest,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:17 PM,10/Dec/25 1:56 PM,10/Dec/25 1:55 PM,,,0,database,storage,"As a *Developer*, I need the system to save all extracted UCC-1 fields in normalized SQL tables so they can be used for verification and reporting.
+*Acceptance Criteria:*
+
+* *Given* extracted data is available
+* *When* the system stores data
+* *Then* each field must map to the correct SQL table
+* *And* duplicates must be avoided",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000br:,Sprint 1 (Email + Extract,,8.0,,,10190,UCC1-3,Data Normalization & Storage,To Do,10/Dec/25 12:17 PM
+"203 Detect filing type (Original, Amendment, Continuation)",UCC1-15,10208,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:16 PM,10/Dec/25 1:55 PM,10/Dec/25 1:56 PM,,,0,classification,,"As a *Legal Assistant*, I need the automation to classify the filing type so the correct verification rules can be applied.
+*Acceptance Criteria:*
+
+* *Given* a UCC-1 document
+* *When* filing type keywords (“Amendment”, “Continuation”, “Termination”) appear
+* *Then* classify filing type accordingly",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000bj:,Sprint 1 (Email + Extract,,5.0,,,10189,UCC1-2,Document Extraction,To Do,10/Dec/25 12:16 PM
+202 Extract collateral description text,UCC1-14,10206,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:10 PM,10/Dec/25 1:55 PM,10/Dec/25 1:55 PM,,,0,collateral,OCR,"As a *Compliance Officer*, I want the system to extract long-form collateral descriptions accurately so the LOS verification can compare text fields without manual intervention.
+*Acceptance Criteria:*
+
+* *Given* the system parses collateral text
+* *When* long paragraphs are present
+* *Then* the system must extract the full text without truncation
+* *And* store it in the database",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000bb:,Sprint 1 (Email + Extract,,13.0,,,10189,UCC1-2,Document Extraction,To Do,10/Dec/25 12:10 PM
+201 Extract debtor information from UCC-1 documents,UCC1-13,10204,Story,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:06 PM,10/Dec/25 1:55 PM,10/Dec/25 1:55 PM,,,0,data-extraction,OCR,"As a *System*, I must extract debtor details such as name, address, and identification numbers from UCC-1 filings using OCR and parsing rules to enable automated verification.
+*Acceptance Criteria:*
+
+* *Given* a UCC-1 filing is uploaded
+* *When* OCR extraction runs
+* *Then* debtor name, address, state, and identifiers must be extracted with ≥ 85% accuracy",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000b3:,Sprint 1 (Email + Extract,,8.0,,,10189,UCC1-2,Document Extraction,To Do,10/Dec/25 12:06 PM
+103 Handle multiple attachments per email,UCC1-12,10202,Story,In Review,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 12:00 PM,16/Dec/25 11:07 AM,10/Dec/25 1:54 PM,,,0,attachment-processing,,"As a *Legal Assistant*, I want the system to process all attachments in an email even if there are multiple UCC-1 files, so no filing is skipped.
+*Acceptance Criteria:*
+
+* *Given* an email contains multiple attachments
+* *When* the system extracts files
+* *Then* all attachments must be individually processed
+* *And* each must generate its own unique filing record",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000av:,Sprint 1 (Email + Extract,,5.0,,,10188,UCC1-1,Email Ingestion Automation,In Progress,16/Dec/25 11:07 AM
+102 Identify UCC-1 related emails automatically,UCC1-11,10201,Story,In Progress,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 11:59 AM,16/Dec/25 11:07 AM,10/Dec/25 1:54 PM,,,0,classification,rule-engine,"*Acceptance Criteria:*
+
+* *Given* new emails enter the mailbox
+* *When* an email contains “UCC-1”, “Financing Statement”, or predefined keywords
+* *Then* it must be classified as a UCC-1 filing email
+* *And* irrelevant emails should be ignored",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000an:,Sprint 1 (Email + Extract,,3.0,,,10188,UCC1-1,Email Ingestion Automation,In Progress,16/Dec/25 11:07 AM
+101  System retrieves emails from UCC-1 inbox,UCC1-10,10199,Story,In Progress,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,High,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 11:19 AM,16/Dec/25 11:06 AM,10/Dec/25 1:54 PM,,,0,automation,email-ingestion,"As an *Operations User*, I want the automation system to continuously read the designated UCC-1 inbox so that all incoming filings are captured without requiring manual monitoring.
+*Acceptance Criteria:*
+
+* *Given* the system is authenticated to the mailbox
+* *When* a new email arrives
+* *Then* the system must detect it and log the message metadata
+* *And* download all attached UCC-1 forms",,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,,0|i000af:,Sprint 1 (Email + Extract,,5.0,,,10188,UCC1-1,Email Ingestion Automation,In Progress,16/Dec/25 11:06 AM
+"Deployment, UAT & Go-Live",UCC1-8,10195,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:58 AM,10/Dec/25 10:58 AM,,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,dark_purple,0|i000a7:,,,,,,,,,To Do,10/Dec/25 10:58 AM
+"Security, Roles & Compliance",UCC1-7,10194,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:58 AM,10/Dec/25 10:58 AM,,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,dark_orange,0|i0009z:,,,,,,,,,To Do,10/Dec/25 10:58 AM
+Dashboard & Reporting,UCC1-6,10193,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:58 AM,10/Dec/25 10:58 AM,,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,blue,0|i0009r:,,,,,,,,,To Do,10/Dec/25 10:58 AM
+Exception Management Workflow,UCC1-5,10192,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:57 AM,10/Dec/25 1:09 PM,10/Dec/25 1:09 PM,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,grey,0|i0009j:,,,,,,,,,To Do,10/Dec/25 10:57 AM
+LOS Verification Engine,UCC1-4,10191,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:57 AM,10/Dec/25 10:57 AM,,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,dark_teal,0|i0009b:,,,,,,,,,To Do,10/Dec/25 10:57 AM
+Data Normalization & Storage,UCC1-3,10190,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:56 AM,10/Dec/25 10:56 AM,,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,yellow,0|i00093:,,,,,,,,,To Do,10/Dec/25 10:56 AM
+Document Extraction,UCC1-2,10189,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:56 AM,10/Dec/25 1:09 PM,10/Dec/25 1:09 PM,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,green,0|i0008v:,,,,,,,,,To Do,10/Dec/25 10:56 AM
+Email Ingestion Automation,UCC1-1,10188,Epic,To Do,UCC1,Credit Union — UCC-1 Filing Automation,software,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,Medium,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,10/Dec/25 10:54 AM,10/Dec/25 1:52 PM,10/Dec/25 1:52 PM,,,0,,,,,Nishiket Khadke,712020:360ebb28-4979-4f3a-914a-46c7dd29adaf,,,,,,,,,,dark_green,0|i0008n:,,,20.0,,,,,,To Do,10/Dec/25 10:54 AM
